@@ -46,16 +46,16 @@ Ce script lit un fichier CSV rempli avec les codes RGBA de chaque pixel.
 ## Les pistes d'améliorations 
 ### Serveur, requêtes et propreté du code
 
-- [ ] Terminer partie serveur ( 2ème serveur qui gère le csv)
-- [ ] Faire le script python qui gère intégration du csv (lien entre page et serveurs)
+- [X] Terminer partie serveur ( 2ème serveur qui gère le csv)
+- [X] Faire le script python qui gère intégration du csv (lien entre page et serveurs)
 - [ ] Optimiser serveur (envoyer que la modification et non pas la grille entière à chaque fois)
-- [ ] Patch bug zoom ( les coordonnées tendent vers 500 quand on zoom)
+- [X] Patch bug zoom ( les coordonnées tendent vers 500 quand on zoom)
 - [ ] Patch tous les bugs mineurs
-- [ ] Setup les serveurs et héberger une version bêta du site online
+- [ ] Setup les serveurs et heberger une version bêta du site online
 - [ ] Ajouter des sécurités pour éviter bots  
-- [ ] Récupérer la grille non pas grâce aux requêtes python mais grâce à une api   
+- [X] Recupérer la grille non pas grace aux requêtes python mais grâce à une api   
 - [ ] Clean site entier
 
 Le schéma présentant les requêtes + fonctionnalités de modification du code :
 
-![schema](https://raw.githubusercontent.com/BananeChocolat/PixelWar/main/presentation/%20SchemaServer.drawio.png)
+![schema](https://github.com/BananeChocolat/PixelWar/blob/main/presentation/SchemaServer.drawio.png)
